@@ -12,7 +12,7 @@ Walls in y and z
 U: no slip
 p: zero gradient
 electric potential:
-    Conductive walls  -> zero gradient
+    Insulating walls  -> zero gradient
     (1) Parallel case: Temperature gradient y direction
     (2) Perpendicular case: Temperature gradient z direction
 
