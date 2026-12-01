@@ -92,7 +92,7 @@ A README is included in cases/buoyantMHDcavity to further explain the case and i
 
 <p align="center">
   <em>
-    2D enclosed buoyant cavity with conductive walls filled with liquid metal
+    2D enclosed buoyant cavity with insulating walls filled with liquid metal
     under a strong horizontal magnetic field. Hartmann boundary layers are indicated.
   </em>
 </p>
